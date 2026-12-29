@@ -1,6 +1,6 @@
 # Simulador de Autômatos para Sistemas de Autenticação
 
-> **Trabalho da faculdade, de abril de 2025.** Hoje eu faria diferente: testes automáticos, CI e os autômatos separados das telas, em
+> **Trabalho em grupo da faculdade, de abril de 2025.** Hoje eu faria diferente: testes automáticos, CI e os autômatos separados das telas, em
 > vez de componentes com mais de mil linhas. Para ver como trabalho agora: [Truco](https://github.com/AndreRuperto/truco), também em
 > React e TypeScript, com as regras num pacote próprio.
 
