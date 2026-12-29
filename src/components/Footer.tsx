@@ -26,11 +26,11 @@ const Footer = () => {
         <div className="animate-in fade-in-50 duration-300">
           <h3 className="text-lg font-medium mb-3">Equipe de Desenvolvimento</h3>
           <div className="flex flex-col items-center space-y-2 text-sm text-gray-600">
-            <div>Julio Augusto Rodrigues Lopes - 30132401</div>
-            <div>José Henrique da Silva Mata - 30525187</div>
-            <div>Miguel de Moraes Bastos - 30129061</div>
-            <div>André Ruperto de Macêdo - 30003032</div>
-            <div>Gabriel Oliveira Faria - 29615267</div>
+            <div>Julio Augusto Rodrigues Lopes</div>
+            <div>José Henrique da Silva Mata</div>
+            <div>Miguel de Moraes Bastos</div>
+            <div>André Ruperto de Macêdo</div>
+            <div>Gabriel Oliveira Faria</div>
           </div>
         </div>
       )}
