@@ -1,5 +1,9 @@
 # Simulador de Autômatos para Sistemas de Autenticação
 
+> **Trabalho da faculdade, de abril de 2025.** Hoje eu faria diferente: testes automáticos, CI e os autômatos separados das telas, em
+> vez de componentes com mais de mil linhas. Para ver como trabalho agora: [Truco](https://github.com/AndreRuperto/truco), também em
+> React e TypeScript, com as regras num pacote próprio.
+
 ## Sobre o Projeto
 
 Este projeto é um simulador interativo que demonstra como autômatos finitos podem modelar sistemas de autenticação, incluindo processos de cadastro, login e verificação em duas etapas (2FA). A aplicação oferece visualizações gráficas de Autômatos Finitos Determinísticos (AFD) e Autômatos Finitos Não-Determinísticos (AFN), permitindo explorar os diferentes fluxos e estados de um sistema de autenticação moderno.
